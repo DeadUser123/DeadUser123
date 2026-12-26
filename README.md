@@ -13,3 +13,4 @@ I'm interested in software development, machine learning, and robotics, with exp
 - Space shooters
 - Minecraft Plugins!
 - Learning new things in CS
+- A website! (should've done this so long ago)
