@@ -10,6 +10,6 @@ I'm interested in software development, machine learning, and robotics, with exp
 - **Interests:** Software Engineering, Robotics, Algorithms etc.
 
 ### What I'm Working On
-- Experimenting with machine learning.
+- Space shooters
 - Minecraft Plugins!
-- Learning new things in CS.
+- Learning new things in CS
