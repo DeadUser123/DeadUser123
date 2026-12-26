@@ -1,4 +1,4 @@
-# Hi, I'm Kevin! 👋
+### Hi, I'm Kevin! 👋
 
 I'm a Computer Science and Business Administration double-degree student at the **University of Waterloo** and **Wilfrid Laurier University**.
 
